@@ -1,10 +1,24 @@
 ```
 (function($) {
     var MODULENAME_UPPERCASE = function(element, options) {
+        this.MODULENAME_LOWERCASE = $(element);
+        this.config = $.extend({
 
+        }, options || {});
+
+        this.classes = {
+            active: 'is-active'
+        };
+
+        this.init();
     };
 
     $.extend(MODULENAME_UPPERCASE.prototype, {
+
+        // Component initialization
+        init: function() {
+            
+        }
 
     });
 
@@ -23,4 +37,5 @@
         });
     };
 })(jQuery);
+
 ```
